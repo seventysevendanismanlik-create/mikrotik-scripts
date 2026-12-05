@@ -76,6 +76,7 @@
 /ip firewall address-list add list=Iran-IP address=31.58.237.0/24 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=31.130.176.0/20 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=31.170.48.0/20 comment=RIPE
+/ip firewall address-list add list=Iran-IP address=31.171.100.0/23 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=31.171.216.0/21 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=31.184.128.0/18 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=31.193.112.0/21 comment=RIPE
@@ -500,6 +501,7 @@
 /ip firewall address-list add list=Iran-IP address=89.219.192.0/18 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=89.221.80.0/20 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=89.235.64.0/18 comment=RIPE
+/ip firewall address-list add list=Iran-IP address=89.251.10.0/24 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=91.92.104.0/24 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=91.92.114.0/24 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=91.92.121.0/24 comment=RIPE
@@ -695,6 +697,7 @@
 /ip firewall address-list add list=Iran-IP address=93.126.0.0/18 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=93.187.70.0/24 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=93.190.24.0/21 comment=RIPE
+/ip firewall address-list add list=Iran-IP address=94.20.158.0/23 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=94.24.0.0/20 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=94.24.16.0/21 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=94.24.80.0/20 comment=RIPE
@@ -765,7 +768,6 @@
 /ip firewall address-list add list=Iran-IP address=95.215.173.0/24 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=103.111.69.0/24 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=103.111.71.0/24 comment=RIPE
-/ip firewall address-list add list=Iran-IP address=103.130.144.0/24 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=103.130.146.0/23 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=103.132.228.0/23 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=103.140.128.0/23 comment=RIPE
@@ -1316,6 +1318,7 @@
 /ip firewall address-list add list=Iran-IP address=185.186.240.0/22 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=185.187.48.0/22 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=185.187.84.0/22 comment=RIPE
+/ip firewall address-list add list=Iran-IP address=185.188.16.0/24 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=185.188.104.0/22 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=185.188.112.0/22 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=185.189.120.0/22 comment=RIPE

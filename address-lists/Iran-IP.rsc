@@ -1672,6 +1672,7 @@
 /ip firewall address-list add list=Iran-IP address=194.146.68.0/23 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=194.146.148.0/22 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=194.146.236.0/22 comment=RIPE
+/ip firewall address-list add list=Iran-IP address=194.147.42.0/24 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=194.147.140.0/24 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=194.147.142.0/24 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=194.147.150.0/24 comment=RIPE

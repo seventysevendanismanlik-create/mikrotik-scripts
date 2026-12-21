@@ -27239,7 +27239,11 @@
 /ip firewall address-list add list=USA-IP address=206.190.224.0/21 comment=RIPE
 /ip firewall address-list add list=USA-IP address=206.190.240.0/20 comment=RIPE
 /ip firewall address-list add list=USA-IP address=206.191.64.0/18 comment=RIPE
-/ip firewall address-list add list=USA-IP address=206.191.128.0/17 comment=RIPE
+/ip firewall address-list add list=USA-IP address=206.191.128.0/19 comment=RIPE
+/ip firewall address-list add list=USA-IP address=206.191.160.0/22 comment=RIPE
+/ip firewall address-list add list=USA-IP address=206.191.168.0/21 comment=RIPE
+/ip firewall address-list add list=USA-IP address=206.191.176.0/20 comment=RIPE
+/ip firewall address-list add list=USA-IP address=206.191.192.0/18 comment=RIPE
 /ip firewall address-list add list=USA-IP address=206.192.0.0/15 comment=RIPE
 /ip firewall address-list add list=USA-IP address=206.194.0.0/16 comment=RIPE
 /ip firewall address-list add list=USA-IP address=206.195.0.0/19 comment=RIPE

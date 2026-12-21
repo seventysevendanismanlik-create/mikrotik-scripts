@@ -5696,6 +5696,7 @@
 /ip firewall address-list add list=Canada-IP address=206.188.202.0/24 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=206.190.232.0/21 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=206.191.0.0/18 comment=RIPE
+/ip firewall address-list add list=Canada-IP address=206.191.164.0/22 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=206.197.9.0/24 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=206.197.31.0/24 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=206.197.151.0/24 comment=RIPE

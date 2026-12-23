@@ -4149,7 +4149,6 @@
 /ip firewall address-list add list=Canada-IP address=199.60.64.0/19 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=199.60.96.0/22 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=199.60.104.0/21 comment=RIPE
-/ip firewall address-list add list=Canada-IP address=199.60.112.0/22 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=199.60.117.0/24 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=199.60.118.0/23 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=199.60.120.0/23 comment=RIPE

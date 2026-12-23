@@ -673,6 +673,7 @@
 /ip firewall address-list add list=Turkey-IP address=153.56.252.0/23 comment=RIPE
 /ip firewall address-list add list=Turkey-IP address=153.56.254.0/24 comment=RIPE
 /ip firewall address-list add list=Turkey-IP address=155.223.0.0/16 comment=RIPE
+/ip firewall address-list add list=Turkey-IP address=157.173.35.0/24 comment=RIPE
 /ip firewall address-list add list=Turkey-IP address=158.94.208.0/22 comment=RIPE
 /ip firewall address-list add list=Turkey-IP address=158.94.216.0/24 comment=RIPE
 /ip firewall address-list add list=Turkey-IP address=159.20.64.0/19 comment=RIPE

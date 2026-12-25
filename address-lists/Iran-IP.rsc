@@ -1040,7 +1040,6 @@
 /ip firewall address-list add list=Iran-IP address=185.88.176.0/22 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=185.88.252.0/22 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=185.89.22.0/24 comment=RIPE
-/ip firewall address-list add list=Iran-IP address=185.89.112.0/22 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=185.92.4.0/22 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=185.92.8.0/22 comment=RIPE
 /ip firewall address-list add list=Iran-IP address=185.92.40.0/22 comment=RIPE

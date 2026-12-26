@@ -22217,7 +22217,7 @@
 /ip firewall address-list add list=USA-IP address=198.162.255.0/24 comment=RIPE
 /ip firewall address-list add list=USA-IP address=198.163.0.0/24 comment=RIPE
 /ip firewall address-list add list=USA-IP address=198.163.32.0/21 comment=RIPE
-/ip firewall address-list add list=USA-IP address=198.163.74.0/23 comment=RIPE
+/ip firewall address-list add list=USA-IP address=198.163.75.0/24 comment=RIPE
 /ip firewall address-list add list=USA-IP address=198.163.92.0/24 comment=RIPE
 /ip firewall address-list add list=USA-IP address=198.163.95.0/24 comment=RIPE
 /ip firewall address-list add list=USA-IP address=198.163.154.0/23 comment=RIPE

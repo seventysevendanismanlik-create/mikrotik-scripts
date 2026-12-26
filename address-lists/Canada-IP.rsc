@@ -3848,6 +3848,7 @@
 /ip firewall address-list add list=Canada-IP address=198.163.48.0/20 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=198.163.64.0/21 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=198.163.72.0/23 comment=RIPE
+/ip firewall address-list add list=Canada-IP address=198.163.74.0/24 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=198.163.76.0/22 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=198.163.80.0/21 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=198.163.88.0/22 comment=RIPE

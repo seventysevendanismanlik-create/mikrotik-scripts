@@ -685,6 +685,7 @@
 /ip firewall address-list add list=USA-IP address=23.137.92.0/24 comment=RIPE
 /ip firewall address-list add list=USA-IP address=23.137.104.0/23 comment=RIPE
 /ip firewall address-list add list=USA-IP address=23.137.108.0/23 comment=RIPE
+/ip firewall address-list add list=USA-IP address=23.137.116.0/24 comment=RIPE
 /ip firewall address-list add list=USA-IP address=23.137.120.0/22 comment=RIPE
 /ip firewall address-list add list=USA-IP address=23.137.124.0/23 comment=RIPE
 /ip firewall address-list add list=USA-IP address=23.137.128.0/23 comment=RIPE
@@ -3473,7 +3474,7 @@
 /ip firewall address-list add list=USA-IP address=46.110.0.0/16 comment=RIPE
 /ip firewall address-list add list=USA-IP address=46.149.16.0/20 comment=RIPE
 /ip firewall address-list add list=USA-IP address=46.168.0.0/15 comment=RIPE
-/ip firewall address-list add list=USA-IP address=46.173.30.0/23 comment=RIPE
+/ip firewall address-list add list=USA-IP address=46.173.30.0/24 comment=RIPE
 /ip firewall address-list add list=USA-IP address=46.182.168.0/22 comment=RIPE
 /ip firewall address-list add list=USA-IP address=46.183.88.0/21 comment=RIPE
 /ip firewall address-list add list=USA-IP address=46.183.144.0/21 comment=RIPE
@@ -10704,8 +10705,7 @@
 /ip firewall address-list add list=USA-IP address=142.249.160.0/20 comment=RIPE
 /ip firewall address-list add list=USA-IP address=142.249.176.0/21 comment=RIPE
 /ip firewall address-list add list=USA-IP address=142.249.191.0/24 comment=RIPE
-/ip firewall address-list add list=USA-IP address=142.249.192.0/21 comment=RIPE
-/ip firewall address-list add list=USA-IP address=142.249.200.0/22 comment=RIPE
+/ip firewall address-list add list=USA-IP address=142.249.192.0/20 comment=RIPE
 /ip firewall address-list add list=USA-IP address=142.249.208.0/21 comment=RIPE
 /ip firewall address-list add list=USA-IP address=142.249.216.0/22 comment=RIPE
 /ip firewall address-list add list=USA-IP address=142.249.221.0/24 comment=RIPE
@@ -15617,6 +15617,7 @@
 /ip firewall address-list add list=USA-IP address=185.106.240.0/22 comment=RIPE
 /ip firewall address-list add list=USA-IP address=185.107.96.0/22 comment=RIPE
 /ip firewall address-list add list=USA-IP address=185.108.84.0/22 comment=RIPE
+/ip firewall address-list add list=USA-IP address=185.111.124.0/22 comment=RIPE
 /ip firewall address-list add list=USA-IP address=185.111.200.0/22 comment=RIPE
 /ip firewall address-list add list=USA-IP address=185.112.55.0/24 comment=RIPE
 /ip firewall address-list add list=USA-IP address=185.113.180.0/22 comment=RIPE
@@ -21216,7 +21217,7 @@
 /ip firewall address-list add list=USA-IP address=198.27.16.0/20 comment=RIPE
 /ip firewall address-list add list=USA-IP address=198.27.32.0/19 comment=RIPE
 /ip firewall address-list add list=USA-IP address=198.27.128.0/17 comment=RIPE
-/ip firewall address-list add list=USA-IP address=198.28.4.0/22 comment=RIPE
+/ip firewall address-list add list=USA-IP address=198.28.0.0/21 comment=RIPE
 /ip firewall address-list add list=USA-IP address=198.28.12.0/22 comment=RIPE
 /ip firewall address-list add list=USA-IP address=198.28.16.0/20 comment=RIPE
 /ip firewall address-list add list=USA-IP address=198.28.32.0/19 comment=RIPE

@@ -615,7 +615,10 @@
 /ip firewall address-list add list=Turkey-IP address=131.222.208.0/21 comment=RIPE
 /ip firewall address-list add list=Turkey-IP address=131.222.216.0/22 comment=RIPE
 /ip firewall address-list add list=Turkey-IP address=131.222.220.0/23 comment=RIPE
-/ip firewall address-list add list=Turkey-IP address=131.222.224.0/19 comment=RIPE
+/ip firewall address-list add list=Turkey-IP address=131.222.224.0/20 comment=RIPE
+/ip firewall address-list add list=Turkey-IP address=131.222.240.0/22 comment=RIPE
+/ip firewall address-list add list=Turkey-IP address=131.222.244.0/23 comment=RIPE
+/ip firewall address-list add list=Turkey-IP address=131.222.248.0/21 comment=RIPE
 /ip firewall address-list add list=Turkey-IP address=134.19.200.0/21 comment=RIPE
 /ip firewall address-list add list=Turkey-IP address=134.255.199.0/24 comment=RIPE
 /ip firewall address-list add list=Turkey-IP address=139.28.32.0/22 comment=RIPE
@@ -665,6 +668,7 @@
 /ip firewall address-list add list=Turkey-IP address=153.56.208.0/23 comment=RIPE
 /ip firewall address-list add list=Turkey-IP address=153.56.211.0/24 comment=RIPE
 /ip firewall address-list add list=Turkey-IP address=153.56.212.0/22 comment=RIPE
+/ip firewall address-list add list=Turkey-IP address=153.56.216.0/21 comment=RIPE
 /ip firewall address-list add list=Turkey-IP address=153.56.224.0/22 comment=RIPE
 /ip firewall address-list add list=Turkey-IP address=153.56.241.0/24 comment=RIPE
 /ip firewall address-list add list=Turkey-IP address=153.56.242.0/23 comment=RIPE

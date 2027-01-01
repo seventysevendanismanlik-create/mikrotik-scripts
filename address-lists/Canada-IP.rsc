@@ -249,6 +249,8 @@
 /ip firewall address-list add list=Canada-IP address=23.169.32.0/24 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=23.169.52.0/24 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=23.169.180.0/24 comment=RIPE
+/ip firewall address-list add list=Canada-IP address=23.169.196.0/24 comment=RIPE
+/ip firewall address-list add list=Canada-IP address=23.169.212.0/24 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=23.170.16.0/24 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=23.170.32.0/23 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=23.170.96.0/24 comment=RIPE
@@ -1467,6 +1469,7 @@
 /ip firewall address-list add list=Canada-IP address=104.151.128.0/21 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=104.152.28.0/22 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=104.152.120.0/22 comment=RIPE
+/ip firewall address-list add list=Canada-IP address=104.152.152.0/22 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=104.152.160.0/21 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=104.152.168.0/22 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=104.152.208.0/22 comment=RIPE
@@ -6423,6 +6426,7 @@
 /ip firewall address-list add list=Canada-IP address=216.238.224.0/20 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=216.239.64.0/19 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=216.240.0.0/20 comment=RIPE
+/ip firewall address-list add list=Canada-IP address=216.240.96.0/21 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=216.240.224.0/20 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=216.241.112.0/20 comment=RIPE
 /ip firewall address-list add list=Canada-IP address=216.241.224.0/20 comment=RIPE
